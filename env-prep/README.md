@@ -1,0 +1,2 @@
+Example usage:
+.\provision-entra-admins.ps1 -GroupName "XP261Admins" -TenantId "85642982-0095-4777-a3e2-147c5c95af60" -TenantDomain "bestruncorp.onmicrosoft.com" -UserPrefix "admin" -UserCount 2 -DefaultPassword "Welcome25#" -CsvPath ".\Users.csv"
